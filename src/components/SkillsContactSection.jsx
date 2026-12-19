@@ -76,7 +76,7 @@ export default function SkillsContactSection({ skillGroups, profile, onSkillJump
               <span className="reg-mark reg-br" />
               <div className="mono-label">DIRECT CHANNELS</div>
               <p style={{ margin: 0, color: 'var(--ink-soft)' }}>
-                Open to entry-level AI / ML Engineer roles, internships, and collaborations on RAG, LLM, and data projects.
+                Open to entry-level Software Engineer, AI Engineer, Data Analyst, and related roles, as well as internships and project collaborations.
               </p>
 
               <div style={{ display: 'grid', gap: '0.6rem', borderTop: '1px solid var(--line)', paddingTop: '1rem' }}>
